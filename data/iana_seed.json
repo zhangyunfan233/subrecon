@@ -1,0 +1,32 @@
+{
+  "_comment": "真实被动 DNS 数据（来源：AlienVault OTX passive_dns，iana.org，2026-12-04 抓取）。用于在没有外网的环境下演示 --source-file 全链路。",
+  "passive_dns": [
+    { "hostname": "www.iana.org" },
+    { "hostname": "data.iana.org" },
+    { "hostname": "sml.draft.iana.org" },
+    { "hostname": "blackhole1.iana.org" },
+    { "hostname": "blackhole2.iana.org" },
+    { "hostname": "feedback.iana.org" },
+    { "hostname": "rdap.iana.org" },
+    { "hostname": "rzm.iana.org" },
+    { "hostname": "sle-dashboard.iana.org" },
+    { "hostname": "lists.iana.org" },
+    { "hostname": "whois.iana.org" },
+    { "hostname": "handbook.int.iana.org" },
+    { "hostname": "pen.iana.org" },
+    { "hostname": "intranet.int.iana.org" },
+    { "hostname": "prisoner.iana.org" },
+    { "hostname": "int.iana.org" },
+    { "hostname": "rdns.int.iana.org" },
+    { "hostname": "opal.int.iana.org" },
+    { "hostname": "rdns-public.int.iana.org" },
+    { "hostname": "dnstest.int.iana.org" },
+    { "hostname": "res-dom.iana.org" },
+    { "hostname": "ftp.iana.org" },
+    { "hostname": "tools.iana.org" },
+    { "hostname": "recursive.iana.org" },
+    { "hostname": "example.iana.org" },
+    { "hostname": "iana.org" },
+    { "hostname": "www.iana.org" }
+  ]
+}

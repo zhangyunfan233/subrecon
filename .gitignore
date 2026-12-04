@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 扫描产物：可能含内网 IP 和资产信息，绝不提交
+out/
+out_*/
+*.log
+
+# 测试临时目录
+tests/_favicon_tmp/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

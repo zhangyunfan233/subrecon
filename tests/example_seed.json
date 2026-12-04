@@ -1,0 +1,4 @@
+{
+  "domain": "example.com",
+  "names": ["www.example.com", "api.example.com"]
+}
